@@ -63,3 +63,7 @@ Results swing sharply by month: spend, conversions, and revenue peaked in **Janu
 2. **Use January as a benchmark:** Leverage January's budget level and campaign mix as a baseline for future planning.
 3. **Evaluate channels by ROI, not spend alone:** Compare channels based on conversions and revenue before reallocating budget.
 4. **Analyze at the category level:** Repeat the performance breakdown per product category using the dashboard's category filters.
+
+
+https://github.com/user-attachments/assets/dad811ed-1056-4bb5-b3f4-b63dded1e871
+
